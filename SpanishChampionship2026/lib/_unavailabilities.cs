@@ -35,7 +35,8 @@ Define("Unavailable",
                       Tuple(2023VELA19, [UnavailableBetween(2026-12-05T16:25, 2026-12-05T16:55)]), # Pablo Amoraga Velasco
                       Tuple(2022LARR02, [UnavailableBetween(2026-12-06T09:34, 2026-12-06T10:10)]), # Aratz Larruzea
                       Tuple(2023LANG03, [UnavailableBetween(2026-12-06T14:54, 2026-12-06T15:30)]), # Alex Rosado Saez de Langarica
-                      Tuple(2010GARC02, [UnavailableBetween(2026-12-05T11:18, 2026-12-05T11:40)])  # Carlos Méndez García-Barroso
+                      Tuple(2010GARC02, [UnavailableBetween(2026-12-05T11:18, 2026-12-05T11:40)]), # Carlos Méndez García-Barroso
+                      Tuple(2016RUIZ05, [UnavailableForDate(2026-12-07)])                          # Iker Carrasco Ruiz
                      ],
                      defaultValue=[]
                     ),
